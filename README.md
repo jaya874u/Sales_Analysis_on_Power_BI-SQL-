@@ -84,9 +84,6 @@ Retail_Sales_Analysis/
 │   ├── ProductPriceRange.png
 │   └── TopSalesRepresentative.png
 │
-├── business impact/
-│   └── Business_Impact.pdf
-│
 └── README.md
 
 
